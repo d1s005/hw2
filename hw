@@ -1,0 +1,28 @@
+using System;
+namespace Module9
+{
+    internal class Program
+    {
+        static void Swap<T>(ref T a, ref T b)
+        {
+            T temp = a;
+            a = b;
+            b = temp;
+        }
+
+        static void Main(string[] args)
+        {
+            int x = 231;
+            int y = 19;
+
+            Swap(ref x, ref y);
+            Console.WriteLine(x + " " + y);
+
+            string s1 = "world hello";
+            string s2 = "bye bye";
+
+            Swap(ref s1, ref s2);
+            Console.WriteLine(s1 + " " + s2);
+        }
+    }
+}
